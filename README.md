@@ -1,47 +1,28 @@
-## Building in public
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=topg85"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=topg85&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=topg85&mode=dark&v=2026-11-11" width="100%" alt="Daniel Carson's code pet" />
+</picture></a>
 
-<div align="center">
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-# Daniel Carson
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=topg85&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=topg85&mode=dark&v=2026-11-11" width="100%" alt="About Daniel Carson: Junior Full Stack Developer | Studied at Code Institute | Skilled in HTML, Tailwind CSS, JavaScript, Python &amp;amp; Django. I’m currently helping Bitesize with their" />
+</picture>
 
-> Technical founder
+<a href="https://github.com/TopG85/vinelifewilmslow"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=topg85&i=0&r=vinelifewilmslow&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=topg85&i=0&r=vinelifewilmslow&mode=dark&v=2026-11-11" width="49%" alt="vinelifewilmslow: Redesign website for Vinelife Church.  Updated layout visuals and site structure and navigation. Dynamic Google Calendar API intergeration for up to date events." /></picture></a> <a href="https://github.com/TopG85/BolusEngine"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=topg85&i=1&r=BolusEngine&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=topg85&i=1&r=BolusEngine&mode=dark&v=2026-11-11" width="49%" alt="BolusEngine: A carbohydrate counting app to help someone with type 1 diabetes workout there insulin dosage." /></picture></a>
+<a href="https://github.com/TopG85/Carson-Web-Studio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=topg85&i=2&r=Carson-Web-Studio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=topg85&i=2&r=Carson-Web-Studio&mode=dark&v=2026-11-11" width="49%" alt="Carson-Web-Studio: Carson Web Studio  Web Designer &amp; Developer  I design and build modern, responsive websites for churches, charities and organisations.  " /></picture></a> <a href="https://github.com/TopG85/Bitesize-Church-Colshaw"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=topg85&i=3&r=Bitesize-Church-Colshaw&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=topg85&i=3&r=Bitesize-Church-Colshaw&mode=dark&v=2026-11-11" width="49%" alt="Bitesize-Church-Colshaw: A prototype website, to show Bitesize the potential of what having a website could do for getting their message out there. Bitesize are now ready after 9 months to start their rebrand." /></picture></a>
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=topg85"><img src="https://www.gitskins.com/api/section/hero?username=topg85&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219686677%3Fu%3Df588bf2c26b6c039ac469f4a997b56842b1d1eb4%26v%3D4" alt="topg85 hero visual" /></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=topg85&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=topg85&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, JavaScript, CSS, Python, Dockerfile, Procfile" />
+</picture>
 
-</div>
-
-## The point of view
-
-> Junior Full Stack Developer | Studied at Code Institute | Skilled in HTML, Tailwind CSS, JavaScript, Python &amp; Django. I’m currently helping Bitesize with their 
-
-- 📍 Based in **Manchester**
-- 👥 **4** followers · **2** following
-
-*Small, useful work over vague claims.*
-
-## Products and proof
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/TopG85/vinelifewilmslow">vinelifewilmslow</a></b></td><td>Redesign website for Vinelife Church.  Updated layout visuals and site structure and navigation. Dynamic Google Calendar API intergeration for up to date events.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/TopG85/BolusEngine">BolusEngine</a></b></td><td>A carbohydrate counting app to help someone with type 1 diabetes workout there insulin dosage.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/TopG85/Carson-Web-Studio">Carson-Web-Studio</a></b></td><td>Carson Web Studio  Web Designer &amp; Developer  I design and build modern, responsive websites for churches, charities and organisations.  <br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/TopG85/Bitesize-Church-Colshaw">Bitesize-Church-Colshaw</a></b></td><td>A prototype website, to show Bitesize the potential of what having a website could do for getting their message out there. Bitesize are now ready after 9 months to start their rebrand.<br/><sub>HTML · 0 stars</sub></td></tr>
-</table>
-
-## Momentum
-
-<table>
-<tr><td align="center"><b>11</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>620</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Start a conversation
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=topg85&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F219686677%3Fu%3Df588bf2c26b6c039ac469f4a997b56842b1d1eb4%26v%3D4" alt="topg85 social visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=topg85&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=topg85&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
 <a href="https://github.com/topg85">GitHub</a>
 
-<p align="center"><sub>Daniel Carson · Founder profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=topg85">GitSkins</a></sub></p>
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=topg85">GitSkins</a></sub>
